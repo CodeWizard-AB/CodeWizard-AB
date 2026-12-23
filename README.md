@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://ik.imagekit.io/jackfruit/Full-Stack%20Developer%20Portfolio%20Banner.png" width="100%" alt="Anunay Argha"/>
+<img src="https://ik.imagekit.io/jackfruit/AI%20Automation%20Developer%20Portfolio%20Banner.png" width="100%" alt="Anunay Argha"/>
 
 # 👋 Hi, I'm Anunay Argha
 
